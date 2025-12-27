@@ -1,0 +1,2 @@
+# Beginner-Friendly-Stock-Market-Course-with-Real-Examples
+If you are looking to start your investing journey, a beginner-friendly stock market course with real examples is the perfect way to gain practical knowledge and confidence. This course is designed to simplify complex stock market concepts, providing clear explanations of trading, investing strategies, and market analysis that even beginners 
